@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkillUp</string>
+    <string name="app_tagline">Learn smarter. Go further. ✨</string>
+
+    <string name="loading">Loading your workspace…</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Pick up where you left off 📘</string>
+    <string name="home_today_goal_title">Today\'s goal 🎯</string>
+    <string name="home_today_goal_body">Let\'s achieve something meaningful — one lesson at a time.</string>
+    <string name="ai_recommendation_title">Smart pick for you 💡</string>
+    <string name="stats_enrolled_label">Enrolled</string>
+    <string name="stats_completed_label">Done</string>
+    <string name="stats_average_label">Avg progress</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Welcome back 👋</string>
+    <string name="create_account">Create your account 🚀</string>
+    <string name="login_subtitle">Sign in to continue your learning journey ✨</string>
+    <string name="register_subtitle">Join learners building real skills every day 📚</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login">Sign in</string>
+    <string name="register">Create account</string>
+    <string name="dont_have_account">New here? Create an account</string>
+    <string name="already_have_account">Already have an account? Sign in</string>
+    <string name="forgot_password">Forgot password?</string>
+
+    <string name="email_required">Email is required</string>
+    <string name="password_required">Password is required</string>
+    <string name="confirm_password_required">Please confirm your password</string>
+    <string name="invalid_email">Please enter a valid email</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+    <string name="passwords_dont_match">Passwords don\'t match</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="featured_courses">Featured for you</string>
+    <string name="view_all">See all</string>
+    <string name="no_courses_available">No courses yet — start your learning journey 🚀</string>
+
+    <string name="search_courses">Search courses, topics, skills…</string>
+    <string name="all">All</string>
+    <string name="programming">Programming</string>
+    <string name="design">Design</string>
+    <string name="business">Business</string>
+    <string name="data_science">Data Science</string>
+
+    <string name="enroll_now">Enroll now</string>
+    <string name="enrolled">Enrolled</string>
+    <string name="enroll">Enroll</string>
+    <string name="start_quiz">Start quiz</string>
+    <string name="lessons">Lessons</string>
+    <string name="progress">Your progress</string>
+
+    <string name="submit_quiz">Submit answers</string>
+    <string name="question">Question</string>
+    <string name="quiz_completed">Quiz completed</string>
+    <string name="quiz_results">Quiz results</string>
+    <string name="score">Score</string>
+    <string name="correct_answers">Correct answers</string>
+    <string name="time_taken">Time taken</string>
+    <string name="passed">PASSED</string>
+    <string name="failed">FAILED</string>
+    <string name="congratulations">Congratulations! You passed the quiz.</string>
+    <string name="try_again">You can retake anytime to improve your score.</string>
+
+    <string name="mark_complete">Mark complete</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="fullscreen">Fullscreen</string>
+    <string name="play_lesson">Play lesson</string>
+    <string name="completed">Completed</string>
+
+    <string name="overall_progress">Your progress</string>
+    <string name="total_courses">Courses</string>
+    <string name="completed_lessons">Lessons done</string>
+    <string name="total_lessons">Lessons total</string>
+    <string name="quizzes_taken">Quizzes taken</string>
+    <string name="average_score">Average score</string>
+    <string name="learning_streak">Learning streak 🏆</string>
+    <string name="current_streak">Current</string>
+    <string name="longest_streak">Best</string>
+    <string name="category_distribution">By category</string>
+    <string name="quiz_performance">Quiz performance</string>
+    <string name="no_progress_data">No progress yet — enroll and start learning 🚀</string>
+
+    <string name="profile_image">Profile image</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="profile_statistics">Your stats</string>
+    <string name="enrolled_courses">Enrolled courses</string>
+    <string name="completion_percentage">Completion</string>
+    <string name="settings">Settings</string>
+    <string name="help_support">Help &amp; support</string>
+    <string name="about">About</string>
+    <string name="logout">Log out</string>
+    <string name="delete_account">Delete account</string>
+
+    <string name="course_thumbnail">Course thumbnail</string>
+
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="continue_action">Continue</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="finish">Finish</string>
+    <string name="retry">Retry</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="warning">Warning</string>
+    <string name="info">Info</string>
+
+    <string name="no_courses_found">Nothing matched your search</string>
+    <string name="no_courses_description">Try another keyword or pick a different category — great courses are waiting 📚</string>
+    <string name="explore_courses">Browse courses</string>
+    <string name="no_progress_found">Your progress hub</string>
+    <string name="no_progress_description">Start a course to see streaks, scores, and milestones here 🎯</string>
+    <string name="start_learning">Start learning</string>
+
+    <string name="ai_progress_insight">Your insights 💡</string>
+    <string name="lessons_header">Course lessons</string>
+    <string name="ai_practice_quiz">Generate AI practice quiz</string>
+    <string name="ai_summary_heading">Lesson summary</string>
+    <string name="ai_tutor_title">AI Tutor</string>
+    <string name="chat_input_hint">Ask a study question…</string>
+    <string name="fab_ai_tutor">Ask AI</string>
+    <string name="video_ai_summary">AI summary</string>
+</resources>

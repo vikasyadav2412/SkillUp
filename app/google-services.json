@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "144099702001",
+    "firebase_url": "https://skillupfirebasenew-default-rtdb.firebaseio.com",
+    "project_id": "skillupfirebasenew",
+    "storage_bucket": "skillupfirebasenew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144099702001:android:76170b6acaa5125b586550",
+        "android_client_info": {
+          "package_name": "com.aanand.skillup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn1zGgr7WepfzZK_F00v3NKfRppXuvsZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144099702001:android:09ab4542d3e081cf586550",
+        "android_client_info": {
+          "package_name": "com.skillup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn1zGgr7WepfzZK_F00v3NKfRppXuvsZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

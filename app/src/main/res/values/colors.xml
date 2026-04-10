@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand — indigo + cyan + amber -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#EEF2FF</color>
+    <color name="primary_gradient_start">#4F46E5</color>
+    <color name="primary_gradient_end">#3730A3</color>
+
+    <color name="secondary">#06B6D4</color>
+    <color name="secondary_dark">#0891B2</color>
+    <color name="secondary_light">#ECFEFF</color>
+    <color name="secondary_gradient_start">#06B6D4</color>
+    <color name="secondary_gradient_end">#0891B2</color>
+
+    <color name="accent">#F59E0B</color>
+    <color name="accent_dark">#D97706</color>
+    <color name="accent_light">#FEF3C7</color>
+
+    <!-- Legacy aliases (used in Kotlin) -->
+    <color name="green">#22C55E</color>
+    <color name="green_light">#DCFCE7</color>
+    <color name="red">#EF4444</color>
+    <color name="red_light">#FEE2E2</color>
+    <color name="orange">#F59E0B</color>
+    <color name="orange_light">#FEF3C7</color>
+    <color name="yellow">#EAB308</color>
+    <color name="purple">#6366F1</color>
+    <color name="purple_light">#E0E7FF</color>
+
+    <!-- Surfaces & text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <color name="background">#F8FAFC</color>
+    <color name="background_light">#FFFFFF</color>
+    <color name="surface_muted">#F1F5F9</color>
+    <color name="background_dark">#0F172A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#0F172A</color>
+
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#1A0F172A</color>
+
+    <color name="divider">#E2E8F0</color>
+    <color name="divider_light">#F1F5F9</color>
+
+    <!-- Navigation -->
+    <color name="bottom_nav_selected">#4F46E5</color>
+    <color name="bottom_nav_unselected">#94A3B8</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+
+    <!-- Gradients -->
+    <color name="gradient_blue_start">#4F46E5</color>
+    <color name="gradient_blue_end">#3730A3</color>
+    <color name="gradient_orange_start">#F59E0B</color>
+    <color name="gradient_orange_end">#D97706</color>
+    <color name="gradient_green_start">#22C55E</color>
+    <color name="gradient_green_end">#16A34A</color>
+    <color name="gradient_purple_start">#6366F1</color>
+    <color name="gradient_purple_end">#4F46E5</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent">#80000000</color>
+    <color name="overlay">#66000000</color>
+
+    <!-- Chat / chips -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="ai_bubble_border">#C7D2FE</color>
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SkillUp"
+        tools:targetApi="31">
+        
+        <!-- Splash Screen Activity -->
+        <activity
+            android:name=".activities.MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.SkillUp.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Authentication Activity -->
+        <activity
+            android:name=".activities.AuthActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.SkillUp" />
+        
+        <!-- Dashboard Activity -->
+        <activity
+            android:name=".activities.DashboardActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.SkillUp" />
+        
+        <!-- Course Detail Activity -->
+        <activity
+            android:name=".activities.CourseDetailActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:parentActivityName=".activities.DashboardActivity"
+            android:theme="@style/Theme.SkillUp" />
+        
+        <!-- Quiz Activity -->
+        <activity
+            android:name=".activities.QuizActivity"
+            android:exported="false"
+            android:label="@string/quiz_results"
+            android:parentActivityName=".activities.CourseDetailActivity"
+            android:theme="@style/Theme.SkillUp" />
+        
+        <!-- Video Player Activity -->
+        <activity
+            android:name=".activities.VideoPlayerActivity"
+            android:exported="false"
+            android:label="@string/play_lesson"
+            android:parentActivityName=".activities.CourseDetailActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SkillUp" />
+
+        <!-- AI Chatbot Activity -->
+        <activity
+            android:name=".activities.AIChatbotActivity"
+            android:exported="false"
+            android:label="@string/ai_tutor_title"
+            android:parentActivityName=".activities.DashboardActivity"
+            android:theme="@style/Theme.SkillUp" />
+        
+    </application>
+
+</manifest>
